@@ -23,7 +23,6 @@ METHOD ...... READ THE PAPER. BUILD IT. MEASURE IT. SEND THE FIX UPSTREAM.
 
 - **Research into working systems.** I turn methods from papers into code that runs in production: code intelligence, agent runtimes, graph databases.
 - **Correctness in scientific software.** I find and fix numerical bugs in solvers, basis-set data and runtimes.
-- **Security research.** I audit AI coding agents and report what I find.
 
 <img width="100%" src="https://raw.githubusercontent.com/po-nuvai/po-nuvai/main/assets/divider.svg" alt="" />
 
@@ -31,8 +30,7 @@ METHOD ...... READ THE PAPER. BUILD IT. MEASURE IT. SEND THE FIX UPSTREAM.
 
 ```
 MERGED ...... 17 PULL REQUESTS · 6 PROJECTS
-IN REVIEW ... 9 PULL REQUESTS · 3 PROJECTS
-SECURITY .... 17 FINDINGS REPORTED · 1 PROJECT
+OPEN ........ 9 PULL REQUESTS · 3 PROJECTS
 ```
 
 **MERGED**
@@ -46,19 +44,13 @@ SECURITY .... 17 FINDINGS REPORTED · 1 PROJECT
 | **[openSUSE/open-build-service](https://github.com/openSUSE/open-build-service)** · Linux package build system | [#19047](https://github.com/openSUSE/open-build-service/pull/19047) Add a PUT endpoint to update comments through the API. | ![1](https://img.shields.io/badge/MERGED-1-111111?style=flat-square) |
 | **[pitchbasketballcreatives/Scoreboard](https://github.com/pitchbasketballcreatives/Scoreboard)** · scoreboard app | [#8](https://github.com/pitchbasketballcreatives/Scoreboard/pull/8) Self-updating Windows start · [#9](https://github.com/pitchbasketballcreatives/Scoreboard/pull/9) Save on export · [#10](https://github.com/pitchbasketballcreatives/Scoreboard/pull/10) 40 games per team · [#13](https://github.com/pitchbasketballcreatives/Scoreboard/pull/13) Remote-page fix | ![4](https://img.shields.io/badge/MERGED-4-111111?style=flat-square) |
 
-**IN REVIEW**
+**OPEN**
 
 | PROJECT | CONTRIBUTION | |
 |---|---|:-:|
 | **[nwchemgit/nwchem](https://github.com/nwchemgit/nwchem)** · computational chemistry | [#1329](https://github.com/nwchemgit/nwchem/pull/1329) Fix wrong exponents in the Cu 3-21G, Mg STO-6G and Y/Zr STO-3G basis sets · [#1330](https://github.com/nwchemgit/nwchem/pull/1330) TDDFT: check `targetsym` against the point group before the DFT runs | ![2](https://img.shields.io/badge/OPEN-2-C8102E?style=flat-square) |
 | **[openSUSE/open-build-service](https://github.com/openSUSE/open-build-service)** · Linux package build system | [#19050](https://github.com/openSUSE/open-build-service/pull/19050) Syntax-highlighted diffs in email notifications · [#19046](https://github.com/openSUSE/open-build-service/pull/19046) End-of-life date for distributions · [#19043](https://github.com/openSUSE/open-build-service/pull/19043) [#19044](https://github.com/openSUSE/open-build-service/pull/19044) [#19045](https://github.com/openSUSE/open-build-service/pull/19045) [#19048](https://github.com/openSUSE/open-build-service/pull/19048) UI fixes | ![6](https://img.shields.io/badge/OPEN-6-C8102E?style=flat-square) |
 | **[httpie/cli](https://github.com/httpie/cli)** · HTTP client | [#1686](https://github.com/httpie/cli/pull/1686) Make `--all` show the 401 response for digest auth. | ![1](https://img.shields.io/badge/OPEN-1-C8102E?style=flat-square) |
-
-**SECURITY RESEARCH**
-
-| PROJECT | CONTRIBUTION | |
-|---|---|:-:|
-| **[arbazkhan971/bharatcode-cli](https://github.com/arbazkhan971/bharatcode-cli)** · terminal AI coding agent | Full security audit: 17 findings reported (1 critical, 3 high), plus a summary report. | ![17](https://img.shields.io/badge/REPORTED-17-C8102E?style=flat-square) |
 
 **MY OWN PROJECT**
 
