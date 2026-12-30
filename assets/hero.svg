@@ -37,7 +37,7 @@
 
   <!-- role -->
   <text x="40" y="220" class="h" font-size="28" fill="#E4DFD6" letter-spacing="1">APPLIED RESEARCH SCIENTIST</text>
-  <text x="40" y="250" class="m" font-size="15" fill="#9A958C" letter-spacing="4">ПРИКЛАДНЫЕ ИССЛЕДОВАНИЯ</text>
+  <text x="40" y="250" class="m" font-size="15" fill="#9A958C" letter-spacing="4">RESEARCH → CODE → UPSTREAM</text>
 
   <text x="40" y="292" class="m" font-size="13" fill="#E4DFD6" letter-spacing="2">NUMERICAL METHODS · SYSTEMS · ML · GPU · RUST</text>
 

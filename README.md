@@ -11,7 +11,7 @@
 
 <img width="100%" src="https://raw.githubusercontent.com/po-nuvai/po-nuvai/main/assets/divider.svg" alt="" />
 
-## ■ 01 — ABOUT / О СЕБЕ
+## ■ 01 — ABOUT
 
 ```
 ROLE ........ APPLIED RESEARCH SCIENTIST
@@ -27,7 +27,7 @@ METHOD ...... READ THE PAPER. BUILD IT. MEASURE IT. SEND THE FIX UPSTREAM.
 
 <img width="100%" src="https://raw.githubusercontent.com/po-nuvai/po-nuvai/main/assets/divider.svg" alt="" />
 
-## ■ 02 — OPEN-SOURCE CONTRIBUTIONS / ВКЛАД В ОТКРЫТЫЙ КОД
+## ■ 02 — OPEN-SOURCE CONTRIBUTIONS
 
 | № | PROJECT | CONTRIBUTION | STATUS |
 |:-:|---|---|:-:|
@@ -53,7 +53,7 @@ METHOD ...... READ THE PAPER. BUILD IT. MEASURE IT. SEND THE FIX UPSTREAM.
 
 <img width="100%" src="https://raw.githubusercontent.com/po-nuvai/po-nuvai/main/assets/divider.svg" alt="" />
 
-## ■ 03 — TOOLS / ИНСТРУМЕНТЫ
+## ■ 03 — TOOLS
 
 **LANGUAGES**
 
@@ -83,7 +83,7 @@ METHOD ...... READ THE PAPER. BUILD IT. MEASURE IT. SEND THE FIX UPSTREAM.
 
 <img width="100%" src="https://raw.githubusercontent.com/po-nuvai/po-nuvai/main/assets/divider.svg" alt="" />
 
-## ■ 04 — OUTPUT / ПОКАЗАТЕЛИ
+## ■ 04 — OUTPUT
 
 <div align="center">
 
@@ -102,7 +102,7 @@ METHOD ...... READ THE PAPER. BUILD IT. MEASURE IT. SEND THE FIX UPSTREAM.
 
 <img width="100%" src="https://raw.githubusercontent.com/po-nuvai/po-nuvai/main/assets/divider.svg" alt="" />
 
-## ■ 05 — CONTRIBUTION BLOCKS / БЛОКИ
+## ■ 05 — CONTRIBUTION BLOCKS
 
 <div align="center">
 
@@ -120,7 +120,7 @@ METHOD ...... READ THE PAPER. BUILD IT. MEASURE IT. SEND THE FIX UPSTREAM.
 
 <img width="100%" src="https://raw.githubusercontent.com/po-nuvai/po-nuvai/main/assets/divider.svg" alt="" />
 
-## ■ 06 — CONTACT / СВЯЗЬ
+## ■ 06 — CONTACT
 
 <div align="center">
 
